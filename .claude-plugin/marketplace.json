@@ -1,0 +1,39 @@
+{
+  "name": "novoads-connector",
+  "owner": {
+    "name": "Novoads",
+    "url": "https://novoads.ai"
+  },
+  "description": "Novoads for Claude: ad recipes and the Novoads connector, which makes the ads.",
+  "plugins": [
+    {
+      "name": "novoads",
+      "description": "Tell Claude what you sell and get a finished UGC video ad for TikTok, Reels and Shorts: an AI actor talking to the camera about your product, with a voice and captions. It also remakes a video ad you like, or a competitor's live ad from the Meta Ad Library, and makes 3D animated ads, clay story ads and a whole week of ads on one yes. In a chat, every paid step shows its price first and waits for your yes. Requires a Novoads account; Claude writes and prices your ad with no plan, and making it uses a paid plan's credits.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Novoads",
+        "url": "https://novoads.ai"
+      },
+      "homepage": "https://novoads.ai/en/mcp",
+      "repository": "https://github.com/novoads/novoads-plugin",
+      "license": "MIT",
+      "keywords": [
+        "ads",
+        "video-ads",
+        "ugc",
+        "ugc-ads",
+        "ai-video-ads",
+        "ai-actors",
+        "tiktok-ads",
+        "ad-creative",
+        "product-video",
+        "competitor-ads",
+        "static-ads",
+        "claymation",
+        "3d-animation"
+      ],
+      "displayName": "Novoads AI Video Ads",
+      "source": "./"
+    }
+  ]
+}

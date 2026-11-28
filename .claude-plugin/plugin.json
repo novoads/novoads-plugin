@@ -1,0 +1,39 @@
+{
+  "name": "novoads",
+  "displayName": "Novoads AI Video Ads",
+  "version": "1.0.0",
+  "description": "Tell Claude what you sell and get a finished UGC video ad for TikTok, Reels and Shorts: an AI actor talking to the camera about your product, with a voice and captions. It also remakes a video ad you like, or a competitor's live ad from the Meta Ad Library, and makes 3D animated ads, clay story ads and a whole week of ads on one yes. In a chat, every paid step shows its price first and waits for your yes. Requires a Novoads account; Claude writes and prices your ad with no plan, and making it uses a paid plan's credits.",
+  "author": {
+    "name": "Novoads",
+    "url": "https://novoads.ai"
+  },
+  "homepage": "https://novoads.ai/en/mcp",
+  "repository": "https://github.com/novoads/novoads-plugin",
+  "license": "MIT",
+  "icon": "./icon.png",
+  "documentationUrl": "https://novoads.ai/en/mcp",
+  "supportUrl": "https://novoads.ai/en/support",
+  "privacyPolicyUrl": "https://novoads.ai/en/privacy-policy",
+  "termsOfServiceUrl": "https://novoads.ai/en/terms-of-service",
+  "keywords": [
+    "ads",
+    "video-ads",
+    "ugc",
+    "ugc-ads",
+    "ai-video-ads",
+    "ai-actors",
+    "tiktok-ads",
+    "ad-creative",
+    "product-video",
+    "competitor-ads",
+    "static-ads",
+    "claymation",
+    "3d-animation"
+  ],
+  "network": {
+    "hosts": [
+      "novoads.ai",
+      "*.r2.cloudflarestorage.com"
+    ]
+  }
+}

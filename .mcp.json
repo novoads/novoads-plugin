@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "novoads": {
+      "type": "http",
+      "url": "https://novoads.ai/api/mcp"
+    }
+  }
+}
