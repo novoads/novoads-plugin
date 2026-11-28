@@ -29,11 +29,5 @@
     "static-ads",
     "claymation",
     "3d-animation"
-  ],
-  "network": {
-    "hosts": [
-      "novoads.ai",
-      "*.r2.cloudflarestorage.com"
-    ]
-  }
+  ]
 }
