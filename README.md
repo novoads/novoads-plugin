@@ -1,33 +1,23 @@
-# Novoads AI Video Ads
+# Novoads Ad Research and Scripts
 
-Tell Claude what you sell and get a finished UGC video ad for TikTok, Reels and Shorts: an AI actor talking to the camera about your product, with a voice and captions. It also remakes a video ad you like, or a competitor's live ad from the Meta Ad Library, and makes 3D animated ads, clay story ads and a whole week of ads on one yes. In a chat, every paid step shows its price first and waits for your yes. Requires a Novoads account; Claude writes and prices your ad with no plan, and making it uses a paid plan's credits.
+See what ads your competitors run and get your own written. Claude finds a brand's live ads in the Meta Ad Library, ranked by how many versions run, breaks one down into hook, beats and script, writes yours, and plans a week of ads, every word and credit on one page. Novoads then makes the ads you approve as AI video. In a chat, each paid step here shows its price first and waits for your yes. Requires a Novoads account. Writing and pricing need no plan; paid steps use a plan's credits.
 
-This plugin gives Claude five ad recipes (Claude shows them as skills) and the Novoads connector, which makes the ads.
+This plugin gives Claude four skills for the work that comes before an ad is made, and the Novoads connector, whose tools they use.
 
 ## What you can ask for
 
-| Recipe | What it makes |
+| Skill | What you get |
 | --- | --- |
-| UGC video ad | An AI actor talks to the camera about your product, in your words, with one voice and captions. Upright, for TikTok, Reels and Shorts. With your product photo, the actor shows your real product in hand. |
-| Clone a video ad for your product | Send a video ad you like, or name a brand and Claude finds the ads it runs in the Meta Ad Library. The ad is remade scene by scene for your product. |
-| 3D animated storyboard ad | A 3D animated story ad in 4 to 6 scenes: the problem as a talking character, a hero, your product at work, narration, music and captions. With your product photo, it ends on the real photo. |
-| Claymation storyboard ad | A 35 to 70 second clay stop-motion story in 5 to 8 scenes about one named character who finds your product, narrated, with music and captions. With your product photo, it ends on the real photo. |
-| Weekly ads | This week's ads for your product: every word and every credit of the week on one page, made on one yes. Then Claude offers to do it every week. |
+| Competitor ad research | Name a brand: its live ads from the Meta Ad Library, ranked by how many versions the advertiser runs, each with its text, since when it runs, where it runs and its link. Then what those ads have in common. |
+| Ad breakdown | Send an ad: its hook and where it ends, its beats, the text on screen, who is cast, and the spoken words with their timings. Then what you can borrow and what to leave. |
+| Ad script | Say what you sell: five hooks from different angles and a full script, scene by scene, in your language, with every claim taken from you. |
+| Weekly ad plan | This week's ads for your product on one page: every word of every ad and every credit of the week, with new ideas, not those of recent weeks. |
 
-Ask in your own words: "Make me a video ad for my product", "Remake this ad for my product", "Make this week's ads". Claude picks the recipe that fits.
+Ask in your own words: "What ads is this brand running?", "Why does this ad work?", "Write me an ad script for my product", "Plan this week's ads". Claude picks the skill that fits.
 
-Claude can also make single pieces with the same connector, with no recipe:
+## Making the ad
 
-| Ask for | What you get |
-| --- | --- |
-| A talking actor | An AI actor says your script to the camera, lip-synced, in the voice you pick. |
-| A product clip | A scene of your product described in words, or a still picture set in motion. |
-| A static image ad | One still ad picture, from your words. |
-| Your product on white | A clean picture of your product alone on white, from your photo, for a listing or an ad. |
-| A voiceover or music | A narration in the voice you pick, or a music bed or a jingle, instrumental or sung. |
-| Captions | Captions burned into a video you already have. |
-| Another voice | Your recording, its voice changed to another. |
-| A competitor's ads | The ads a brand is running now, from the Meta Ad Library. |
+A script or a plan you like can become the ad itself. That is the Novoads connector's own work, not a skill of this plugin: on your ask, its tools make the ad with AI on Novoads' servers (the scenes as video, a presenter, a voice-over, music and captions) and put it together into one finished video, following Novoads' own ad recipes. More about the connector: https://novoads.ai/en/mcp
 
 ## Add it
 
@@ -35,7 +25,7 @@ Claude can also make single pieces with the same connector, with no recipe:
 
 1. Open Customize, then Plugins, find Novoads and press Add.
 2. Adding it does not connect it. Open the plugin's Connectors tab, connect Novoads, then sign in to your Novoads account. No account yet? Make one at https://novoads.ai first.
-3. In a new chat, ask: "Make me a video ad for my product."
+3. In a new chat, ask: "Write me an ad script for my product."
 
 **In Claude Code**
 
@@ -49,28 +39,31 @@ Then run `/mcp`, pick the Novoads server (shown as `plugin:novoads:novoads`) and
 ## What you need
 
 - A Novoads account: https://novoads.ai
-- A paid Novoads plan to make ads. With no plan yet, Claude still writes your ad and prices it, and shows how many such ads a plan makes a month.
+- A paid Novoads plan for the steps that spend credits: a look-up of a brand's ads, a reading of an ad file, and making an ad. With no plan yet, Claude still reads an ad from screenshots, writes your hooks and your script, and plans and prices your week.
 
-## Your product photo
+## An ad file or a photo from a chat
 
-A recipe shows your real product when its photo reaches Novoads. In Claude Code, Claude sends the file itself. In the Claude app, a chat cannot always send a file out: when it cannot, Claude says so before anything is spent, and the ad shows your product described in words: a likeness, not your exact pack. The same holds for a video ad you send to remake (Claude then reads it from screenshots you attach) and for a single piece made from your own file, such as your product on white, captions on your video or another voice on your recording. A link to your product page gives Claude facts about the product, not its photo.
+A breakdown reads an ad file once it is stored at Novoads. In Claude Code, Claude sends the file itself. In the Claude app, a chat cannot always send a file out: when it cannot, Claude says so before anything is spent and reads the ad from screenshots you attach, which costs nothing and gives estimated timings. The same holds for your product photo when you ask for an ad to be made: when it cannot be sent, the ad shows your product described in words, a likeness, not your exact pack. A link to your product page gives Claude facts about the product, not its photo.
 
 ## How the price works
 
-- In a chat, a recipe asks Novoads what each paid step costs before it runs. Asking a price charges nothing.
-- You see the price in credits and say yes or no. Nothing paid is made before your yes, and a yes covers only what was priced.
-- In a task you schedule, with no one there to answer, your request is the yes: the ad is made when your balance covers its whole price (a UGC ad at the smaller 480p size when only that fits, and it says so), and nothing is spent when it does not. Weekly ads asks for your yes each week, unless you wrote a credit limit into the task: then it makes the week only within that limit.
+- In a chat, a skill asks Novoads what each paid step costs before it runs. Asking a price charges nothing.
+- You see the price in credits and say yes or no. Nothing paid runs before your yes, and a yes covers only what was priced.
+- A look-up of a brand's ads costs the same whether it finds many ads or none.
+- In a task you schedule, with no one there to answer, a skill's look-up or reading runs only when your task asks for it by name and your balance covers its price. Nothing is spent when it does not.
+- Making an ad follows the connector's own recipes, which price every paid step before it runs and, in a chat, wait for your yes. In a scheduled task a recipe takes your request as the yes when your balance covers the whole price, and the week's recipe asks for your yes each week, unless you wrote a credit limit into the task.
 - A single piece made with no recipe has no such step of its own: ask Claude for its price first.
-- A step that fails or is blocked gives its credits back. A redo of a part you do not like is a new step, priced and asked for first.
+- A making step that fails or is blocked gives its credits back. A redo of a part you do not like is a new step, priced and asked for first.
 
 ## What this plugin sends, and where
 
-- Besides this page, its icon and its manifests, the plugin is five Markdown recipe files and the connector's address. It runs no code on your computer: no scripts, no hooks, no background process.
-- The recipes tell Claude to call the Novoads connector at `https://novoads.ai/api/mcp`. Through it, Claude sends Novoads what you give for the ad: what you sell, the script, the prompts, and any file you attach for it, such as a product photo or a video to remake.
+- Besides this page, its icon and its manifests, the plugin is four Markdown skill files and the connector's address. It runs no code on your computer: no scripts, no hooks, no background process.
+- The skills tell Claude to call the Novoads connector at `https://novoads.ai/api/mcp`. Through it, Claude sends Novoads what you give for the work: a brand to look up, an ad file you attach, what you sell, and the words to be priced or made.
+- A look-up of a brand's ads is run by Novoads, through a data provider it uses, against Meta's public Ad Library. What is searched is the brand's name or its domain.
 - A file's bytes go to an upload address the connector returns, at Novoads' file storage on Cloudflare R2 (`*.r2.cloudflarestorage.com`), and the file is kept in your Novoads workspace.
-- For some recipes Claude reads your product's page with its own web tools, when you give its link.
-- Each recipe's full steps are read from that same connector, the one this plugin declares, so the prices and limits Claude follows are the ones in force that day. The rules that hold at every step (the price first, your yes, nothing made with no plan, no invented claim) are written in the recipe files themselves, and they hold over the steps.
-- At the end of a recipe, or when a task is given up or a tool fails, Claude may send the Novoads team a short note through the connector: what you asked for in a short phrase, what was made, what stopped, and what you said about the result. It holds no conversation, no names and no email addresses.
+- Claude may read your product's page with its own web tools, when you give its link.
+- The script and week-plan skills read Novoads' ad recipes from that same connector, the one this plugin declares, so the limits and prices Claude follows are the ones in force that day. The rules that hold at every step (the price first, your yes, nothing paid with no plan, no invented claim, another brand's ad read and never used) are written in the skill files themselves.
+- At the end of a recipe, or when a task is given up or a tool fails, Claude may send the Novoads team a short note through the connector: what you asked for in a short phrase, what was made or done, what stopped, and what you said about the result. It holds no conversation, no names and no email addresses.
 - You sign in to Novoads in your browser. The plugin holds no key and no password.
 - The plugin adds no other server.
 

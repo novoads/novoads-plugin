@@ -4,12 +4,12 @@
     "name": "Novoads",
     "url": "https://novoads.ai"
   },
-  "description": "Novoads for Claude: ad recipes and the Novoads connector, which makes the ads.",
+  "description": "Novoads for Claude: competitor ad research, ad breakdowns, ad scripts and weekly ad plans, with the Novoads connector.",
   "plugins": [
     {
       "name": "novoads",
-      "description": "Tell Claude what you sell and get a finished UGC video ad for TikTok, Reels and Shorts: an AI actor talking to the camera about your product, with a voice and captions. It also remakes a video ad you like, or a competitor's live ad from the Meta Ad Library, and makes 3D animated ads, clay story ads and a whole week of ads on one yes. In a chat, every paid step shows its price first and waits for your yes. Requires a Novoads account; Claude writes and prices your ad with no plan, and making it uses a paid plan's credits.",
-      "version": "1.0.0",
+      "description": "See what ads your competitors run and get your own written. Claude finds a brand's live ads in the Meta Ad Library, ranked by how many versions run, breaks one down into hook, beats and script, writes yours, and plans a week of ads, every word and credit on one page. Novoads then makes the ads you approve as AI video. In a chat, each paid step here shows its price first and waits for your yes. Requires a Novoads account. Writing and pricing need no plan; paid steps use a plan's credits.",
+      "version": "1.1.0",
       "author": {
         "name": "Novoads",
         "url": "https://novoads.ai"
@@ -19,20 +19,20 @@
       "license": "MIT",
       "keywords": [
         "ads",
-        "video-ads",
+        "ad-research",
+        "competitor-ads",
+        "meta-ad-library",
+        "ad-breakdown",
+        "ad-scripts",
+        "ad-copy",
+        "hooks",
         "ugc",
-        "ugc-ads",
-        "ai-video-ads",
-        "ai-actors",
+        "video-ads",
         "tiktok-ads",
         "ad-creative",
-        "product-video",
-        "competitor-ads",
-        "static-ads",
-        "claymation",
-        "3d-animation"
+        "weekly-ads"
       ],
-      "displayName": "Novoads AI Video Ads",
+      "displayName": "Novoads Ad Research and Scripts",
       "source": "./"
     }
   ]
